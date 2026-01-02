@@ -26,6 +26,8 @@ public class excercice4 {
 	        // Close the scanner
 	        clavier.close();
 	    }
+	
+
 	}
 
 }

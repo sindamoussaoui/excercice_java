@@ -30,7 +30,10 @@ public class excercice3 {
 	        System.out.println("Tableau inverse :");
 	        for (int i = 0; i < tableau.length; i++) {
 	            System.out.print(tableau[i] + " ");
+	            
 	        }
+	     // first commit
+
 	    }
 	}
 
